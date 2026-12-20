@@ -1,0 +1,13 @@
+cat > .gitignore << 'EOF'
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.adk/
+*.db
+*.AVI
+*.avi
+EOF
